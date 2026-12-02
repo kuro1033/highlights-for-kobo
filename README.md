@@ -47,7 +47,13 @@ The app is written in SwiftUI and uses only the system SQLite3 library — no th
 
 ## Screenshots
 
-Screenshots coming soon.
+![Browse highlights by book and chapter](docs/screenshots/book-highlights.png)
+
+| Daily Review | Search |
+|---|---|
+| ![Daily review](docs/screenshots/daily-review.png) | ![Full-text search](docs/screenshots/search.png) |
+| **Starred highlights** | **Welcome screen** |
+| ![Starred highlights](docs/screenshots/starred.png) | ![Welcome screen](docs/screenshots/welcome.png) |
 
 ## License
 

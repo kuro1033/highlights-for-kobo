@@ -47,7 +47,13 @@ swift run
 
 ## 截圖
 
-截圖即將補上。
+![依書籍與章節瀏覽劃線](docs/screenshots/book-highlights.png)
+
+| 每日回顧 | 全文搜尋 |
+|---|---|
+| ![Daily review](docs/screenshots/daily-review.png) | ![Full-text search](docs/screenshots/search.png) |
+| **重要劃線** | **歡迎畫面** |
+| ![Starred highlights](docs/screenshots/starred.png) | ![Welcome screen](docs/screenshots/welcome.png) |
 
 ## 授權
 
