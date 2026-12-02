@@ -1,0 +1,17 @@
+# Kobo databases and SQLite sidecars
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Swift / Xcode
+.build/
+.swiftpm/
+.DS_Store
+xcuserdata/
+*.xcuserstate
+
+# Exported Markdown (keep project READMEs)
+*.md
+!README.md
+!README.zh-TW.md
+!LICENSE
